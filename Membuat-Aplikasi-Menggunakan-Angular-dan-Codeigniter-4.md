@@ -1,6 +1,7 @@
                                                                  بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم
 
 Langkah - langkah : 
+
 **1. Membuat database terlebih dahulu**
 ![image](https://user-images.githubusercontent.com/62321033/88694611-f5bf2d80-d12a-11ea-9533-875bc6eef808.png)
 
