@@ -95,3 +95,7 @@ Tampilan `Edit`
 
 Tampilan setelah di `Delete`
 ![image](https://user-images.githubusercontent.com/62321033/88707395-5f940300-d13c-11ea-835b-43b5b5dc55ff.png)
+
+
+
+                                                                   صَدَقَ اللهُ اْلعَظِيْمُ 
