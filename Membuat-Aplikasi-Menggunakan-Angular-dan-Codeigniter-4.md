@@ -1,4 +1,4 @@
-**## بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم**
+                                                                   **بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم**
 
 Langkah - langkah : 
 **1. Membuat database terlebih dahulu**
